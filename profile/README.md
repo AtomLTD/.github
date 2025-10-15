@@ -1,6 +1,6 @@
 # ⚛️ Atom
 
-**A creative collective building open-source tools that matter.**
+**A creative collective building tools that matter.**
 
 We are a group of developers, designers, and thinkers united by a simple belief: great software should be accessible to everyone. No corporate agendas, no compromises on privacy, no barriers to entry.
 
